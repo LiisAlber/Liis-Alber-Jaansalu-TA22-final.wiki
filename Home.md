@@ -1,3 +1,3 @@
 # Külalistemaja koduleht
 
-Siin wiki's tutvustan projekti, mille eesmärk on luua koduleht minu tulevasele külalistemajale. See on isiklik ettevõtmine, kus ma rakendan oma oskusi ja ideid, et pakkuda külastajatele meeldivat ja sujuvat broneerimiskogemust. 
+See on minu isiklik projekt, mille raames loon kodulehte külalistemajale. Projekti arenduses töötab koos minuga UX/UI disainer, et kindlustada visuaalselt meeldiv kasutuskogemus.
