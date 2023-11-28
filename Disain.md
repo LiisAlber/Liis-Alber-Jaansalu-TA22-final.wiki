@@ -1,6 +1,6 @@
 # Kodulehe disain
 
-SaarStay koduleht on loodud pakkuma kasutajasõbralikku ja intuitiivset navigeerimiskogemust. Disaini keskmes on selgus ja mugavus, mis toetab sujuvat broneerimisprotsessi ja pakub kiiret ülevaadet pakutavatest teenustest.
+SaarStay koduleht on loodud pakkuma kasutajasõbralikku ja intuitiivset navigeerimiskogemust. Disaini keskmes on selgus ja mugavus, mis toetab broneerimisprotsessi ja pakub kiiret ülevaadet pakutavatest teenustest.
 
 ### Avaleht:
 Avalehel on suur esiletõstetud pilt, mis annab kohese ettekujutuse pakutavast majutuskogemusest. Allpool on toodud lühike sissejuhatus teenustesse, millele järgneb nupu "Book now" kaudu broneerimisvoog. Samuti on kuvatud lisateenused, hinnakiri, tagasiside, et kutsuda esile huvi ja pakkuda lisaväärtust.
