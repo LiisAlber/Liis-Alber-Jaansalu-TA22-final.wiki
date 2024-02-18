@@ -4,4 +4,4 @@ See on minu isiklik projekt, mille raames loon kodulehte külalistemajale. Proje
 
 [Link](https://saarstay.bi5i76at7ni1s.eu-central-1.cs.amazonlightsail.com/)
 
-Esialgne projekt on tehtud Node.js + Typescriptiga (kõik ei tööta).
+Esialgne projekt on tehtud Node.js + Typescriptiga.
