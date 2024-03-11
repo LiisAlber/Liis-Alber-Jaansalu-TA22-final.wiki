@@ -31,3 +31,8 @@
 * date_submitted (atimestamp): Tagasiside esitamise kuupäev.
 * rating (int4): Külalise poolt antud hinnang.
 * status (feedback_status): Tagasiside staatus (nt ülevaadatud, ülevaatamisel).
+
+
+**Administraator:** Kuna süsteemis on ainult administraatori kasutaja, on kasutajahaldus lihtne ja otsekohene. See võimaldab keskenduda olulisematele ärifunktsioonidele, vähendades keerukust ja potentsiaalset turvariski.
+**Broneeringute jälgimine:** Kõik, mida pean teadma broneeringute kohta, on ühes kohas. See teeb elu lihtsamaks, kuna saan kiirelt vaadata, kes tuleb külla, millal nad tulevad ja mis on nende erisoovid. 
+**Tagasiside kogumine:** Tagasiside tabel võimaldab koguda ja analüüsida külaliste arvamusi, mis on väärtuslik kvaliteedi parandamiseks ja positiivse maine kujundamiseks. 
